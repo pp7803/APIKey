@@ -29,7 +29,7 @@
 Ứng dụng Anti-Hex hỗ trợ 3 nền tảng (macOS, Windows, iOS) để bảo vệ file `.dylib` build từ bản **Full (`6.3F` / `6.3FC`)**:
 
 #### Tải về
-- [PPAPIKey Hash Generator (zip)](https://ppapikey.xyz/PPAPIkeyHashGenerator.zip) — gồm bản macOS (`PPAPIKey Hash Generator.dmg` / CLI `pphash`), Windows (`PPHashGenerator.Windows-win-x64.zip`) và iOS (`PPAPIKey Hash Generator.ipa`).
+- [PPAPIKey Hash Generator (zip)](https://ppapikey.xyz/PPHashGenerator-All-2.0.0.zip) — gồm bản macOS (`PPAPIKey Hash Generator.dmg` / CLI `pphash`), Windows (`PPHashGenerator.Windows-win-x64.zip`) và iOS (`PPAPIKey Hash Generator.ipa`).
 
 <div align="center">
 
@@ -106,7 +106,7 @@
 
 ### 2. Anti-Hex Application (`PPAPIKey Hash Generator` / `pphash`)
 
-Download: [PPAPIKey Hash Generator (zip)](https://ppapikey.xyz/PPAPIkeyHashGenerator.zip) (macOS, Windows, iOS).
+Download: [PPAPIKey Hash Generator (zip)](https://ppapikey.xyz/PPHashGenerator-All-2.0.0.zip) (macOS, Windows, iOS).
 
 | Account | Tool Login |
 | ------- | ---------- |
